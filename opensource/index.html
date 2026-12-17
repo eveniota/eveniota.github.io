@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>eveniota — opensource</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <a class="site-title" href="/about">eveniota</a>
+      <nav aria-label="Primary">
+        <a href="/about">about</a>
+        <a href="/opensource" aria-current="page">opensource</a>
+        <a href="/projects">projects</a>
+        <a href="/blogs">blogs</a>
+      </nav>
+    </header>
+
+    <section>
+      <h1>Open Source</h1>
+      <p class="muted">
+        Contributions to KDE (invent.kde.org), Envoy Gateway, and Envoy.
+      </p>
+      <div id="opensource-filters" class="filters" aria-label="Filter contributions"></div>
+      <p id="opensource-status" class="muted"></p>
+      <ul id="opensource-list" class="item-list"></ul>
+    </section>
+  </main>
+  <script src="../script.js"></script>
+</body>
+</html>
